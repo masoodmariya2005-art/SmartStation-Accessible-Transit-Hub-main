@@ -1,0 +1,5 @@
+{
+  "name": "SmartStation: Accessible Transit Hub",
+  "description": "A high-contrast, accessible interface for bus arrivals, tactile controls, and station guidance.",
+  "requestFramePermissions": []
+}

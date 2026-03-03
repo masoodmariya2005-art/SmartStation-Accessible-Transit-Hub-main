@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-bus-yellow: #f9f506;
+  --color-bus-green: #22c55e;
+  --color-bus-red: #ef4444;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased;
+  }
+}
+
+.e-ink-texture {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.03;
+  z-index: 50;
+  background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+}
+
+.pulsing-blue {
+  background-color: #3b82f6;
+  box-shadow: 0 0 20px #3b82f6;
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: .7;
+    transform: scale(0.95);
+  }
+}
+
+.solid-green {
+  background-color: #22c55e;
+  box-shadow: 0 0 20px #22c55e;
+}
